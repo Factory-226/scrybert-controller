@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.5 16.5 75 75">
+  <!-- Scrybert mark, from android/app/src/main/res/drawable/ic_launcher_foreground_orb.xml
+       (2026-10-22 beta orb: three flat yellows stepped to the upper left, thin ring, dot; no
+       highlight arc). Transparent background, cropped to the disc with a 1.5-unit margin. -->
+  <circle cx="54" cy="54" r="36" fill="#D98E04"/>
+  <circle cx="51.1" cy="51.1" r="31.7" fill="#FFC233"/>
+  <circle cx="46.8" cy="46.8" r="20.2" fill="#FFD24D"/>
+  <circle cx="54" cy="54" r="16.2" fill="none" stroke="#3A2C10" stroke-width="3.1"/>
+  <circle cx="54" cy="54" r="5.4" fill="#3A2C10"/>
+</svg>
